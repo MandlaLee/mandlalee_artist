@@ -1,168 +1,179 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10120f">
-  <meta name="description" content="Mandla Lee — independent artist and storyteller from Phalaborwa, South Africa. Discover LIFE IN PURPLE and the latest music.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Mandla Lee — Official Artist Website">
-  <meta property="og:description" content="Independent artist. Storyteller. From Phalaborwa, South Africa. Listen to LIFE IN PURPLE.">
-  <title>Mandla Lee — Official Artist Website</title>
-  <style>
-    :root{color-scheme:dark;--bg:#10120f;--panel:#171a16;--ink:#f2f1e9;--muted:#a5aa9d;--green:#b6ef55;--purple:#9b75c8;--line:rgba(255,255,255,.12)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
-    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font-weight:800;letter-spacing:.12em;font-size:14px}.brand span{color:var(--green)}
-    nav{display:flex;gap:26px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav a:hover,.social a:hover{color:var(--green)}
-    .hero{min-height:570px;display:grid;align-content:center;padding:90px 0 100px;position:relative}
-    .eyebrow{color:var(--green);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:bold}
-    h1{font-size:clamp(64px,12vw,142px);line-height:.83;letter-spacing:-.085em;margin:28px 0 26px;font-weight:800}
-    h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(242,241,233,.7)}
-    .intro{max-width:490px;color:var(--muted);font-size:17px}
-    .hero-mark{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:min(34vw,360px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(182,239,85,.2),transparent 36%),radial-gradient(circle at 60% 60%,rgba(155,117,200,.2),transparent 55%);border:1px solid rgba(182,239,85,.22);box-shadow:0 0 100px rgba(182,239,85,.07),inset 0 0 70px rgba(155,117,200,.08)}
-    .hero-mark:before,.hero-mark:after{content:"";position:absolute;inset:12%;border:1px solid rgba(242,241,233,.13);border-radius:50%;transform:rotate(-28deg) scaleY(.42)}
-    .hero-mark:after{transform:rotate(48deg) scaleY(.42);border-color:rgba(182,239,85,.25)}
-    .cta{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:15px 20px;background:var(--green);color:#11150c;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-    .cta:hover{background:#d0ff83}
-    section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
-    h2{font-size:clamp(32px,5vw,54px);line-height:1;letter-spacing:-.06em;margin:12px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:260px}
-    .release{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
-    .art{min-height:360px;aspect-ratio:1.12;background:linear-gradient(140deg,#251b32,#60427c 48%,#17151d);position:relative;overflow:hidden;display:flex;align-items:end;padding:30px}
-    .art:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;top:-16%;right:-7%;background:radial-gradient(circle at 35% 35%,#c9a7e6,transparent 65%);filter:blur(2px);opacity:.85}
-    .art:after{content:"";position:absolute;width:85%;height:150%;left:8%;top:5%;border:1px solid rgba(255,255,255,.24);border-radius:50%;transform:rotate(32deg)}
-    .art-title{position:relative;z-index:1;font-size:clamp(34px,6vw,68px);line-height:.85;letter-spacing:-.08em;font-weight:900}
-    .art-title small{display:block;font-size:10px;letter-spacing:.28em;margin-bottom:14px;color:#e7d9f4}
-    .release-copy h3{font-size:clamp(36px,5vw,58px);line-height:.95;letter-spacing:-.07em;margin:0 0 18px}.release-copy p{color:var(--muted);max-width:420px}
-    .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0}
-    .track{padding:18px;background:var(--panel);border:1px solid var(--line);font-size:12px;letter-spacing:.1em}.track b{display:block;color:var(--green);font-size:10px;margin-bottom:12px}
-    .links{display:flex;flex-wrap:wrap;gap:12px}.links a{border:1px solid var(--line);padding:13px 17px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.links a:hover{border-color:var(--green);color:var(--green)}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-grid p{margin:0;color:var(--muted);font-size:16px;max-width:560px}
-    .social{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-    footer{padding:30px 0 42px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}nav{gap:13px;font-size:10px}.hero{min-height:520px;padding:80px 0}.hero-mark{width:48vw;right:-9%;top:38%;opacity:.65}h1{font-size:clamp(62px,17vw,100px)}.intro{max-width:360px;position:relative;z-index:1}.release,.about-grid{grid-template-columns:1fr;gap:28px}.art{min-height:300px}.section-head{display:block}.section-note{margin-top:16px}.tracks{grid-template-columns:1fr}section{padding:66px 0}footer{flex-direction:column}}
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#10120f">
+ <meta name="description" content="Discover the music of Mandla Lee, an independent recording artist from Phalaborwa, South Africa. Explore Naval Hill, LIFE IN PURPLE, TYANARCHY VOL. 1 and TYANARCHY VOL. 2.">
+ <link rel="canonical" href="https://mandlalee.github.io/mandlalee_artist/">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://mandlalee.github.io/mandlalee_artist/">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Mandla Lee | Official Website">
+ <meta name="twitter:description" content="Explore the music and releases of Mandla Lee, independent recording artist from Phalaborwa, South Africa.">
+ <meta property="og:title" content="Mandla Lee  Official Artist Website">
+ <meta property="og:description" content="Official website of Mandla Lee, independent recording artist from Phalaborwa, South Africa. Explore his music, releases and videos.">
+ <title>Mandla Lee  Official Artist Website</title>
+ <style>
+  :root{color-scheme:dark;--bg:#10120f;--panel:#171a16;--ink:#f2f1e9;--muted:#a5aa9d;--green:#b6ef55;--purple:#9b75c8;--line:rgba(255,255,255,.12)}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+  a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+  header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+  .brand{font-weight:800;letter-spacing:.12em;font-size:14px}.brand span{color:var(--green)}
+  nav{display:flex;gap:26px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav a:hover,.social a:hover{color:var(--green)}
+  .hero{min-height:570px;display:grid;align-content:center;padding:90px 0 100px;position:relative}
+  .eyebrow{color:var(--green);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:bold}
+  h1{font-size:clamp(64px,12vw,142px);line-height:.83;letter-spacing:-.085em;margin:28px 0 26px;font-weight:800}
+  h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(242,241,233,.7)}
+  .intro{max-width:490px;color:var(--muted);font-size:17px}
+  .hero-mark{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:min(34vw,360px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(182,239,85,.2),transparent 36%),radial-gradient(circle at 60% 60%,rgba(155,117,200,.2),transparent 55%);border:1px solid rgba(182,239,85,.22);box-shadow:0 0 100px rgba(182,239,85,.07),inset 0 0 70px rgba(155,117,200,.08)}
+  .hero-mark:before,.hero-mark:after{content:"";position:absolute;inset:12%;border:1px solid rgba(242,241,233,.13);border-radius:50%;transform:rotate(-28deg) scaleY(.42)}
+  .hero-mark:after{transform:rotate(48deg) scaleY(.42);border-color:rgba(182,239,85,.25)}
+  .cta{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:15px 20px;background:var(--green);color:#11150c;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+  .cta:hover{background:#d0ff83}
+  section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+  h2{font-size:clamp(32px,5vw,54px);line-height:1;letter-spacing:-.06em;margin:12px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:260px}
+  .release{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+  .art{min-height:360px;aspect-ratio:1.12;background:linear-gradient(140deg,#251b32,#60427c 48%,#17151d);position:relative;overflow:hidden;display:flex;align-items:end;padding:30px}
+  .art:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;top:-16%;right:-7%;background:radial-gradient(circle at 35% 35%,#c9a7e6,transparent 65%);filter:blur(2px);opacity:.85}
+  .art:after{content:"";position:absolute;width:85%;height:150%;left:8%;top:5%;border:1px solid rgba(255,255,255,.24);border-radius:50%;transform:rotate(32deg)}
+  .art-title{position:relative;z-index:1;font-size:clamp(34px,6vw,68px);line-height:.85;letter-spacing:-.08em;font-weight:900}
+  .art-title small{display:block;font-size:10px;letter-spacing:.28em;margin-bottom:14px;color:#e7d9f4}
+  .release-copy h3{font-size:clamp(36px,5vw,58px);line-height:.95;letter-spacing:-.07em;margin:0 0 18px}.release-copy p{color:var(--muted);max-width:420px}
+  .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0}
+  .track{padding:18px;background:var(--panel);border:1px solid var(--line);font-size:12px;letter-spacing:.1em}.track b{display:block;color:var(--green);font-size:10px;margin-bottom:12px}
+  .links{display:flex;flex-wrap:wrap;gap:12px}.links a{border:1px solid var(--line);padding:13px 17px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.links a:hover{border-color:var(--green);color:var(--green)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-grid p{margin:0;color:var(--muted);font-size:16px;max-width:560px}
+  .social{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+  footer{padding:30px 0 42px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}
+  @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}nav{gap:13px;font-size:10px}.hero{min-height:520px;padding:80px 0}.hero-mark{width:48vw;right:-9%;top:38%;opacity:.65}h1{font-size:clamp(62px,17vw,100px)}.intro{max-width:360px;position:relative;z-index:1}.release,.about-grid{grid-template-columns:1fr;gap:28px}.art{min-height:300px}.section-head{display:block}.section-note{margin-top:16px}.tracks{grid-template-columns:1fr}section{padding:66px 0}footer{flex-direction:column}}
 
 
-    .spotify-embed{width:min(100%,900px);margin:0 auto;min-height:352px;border-radius:12px;overflow:hidden;background:#121212}
-    .spotify-embed iframe{display:block;width:100%;height:352px;border:0}
-\n    .video-player{width:min(100%,1100px);margin:0 auto;aspect-ratio:16/9;background:#080808;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 80px rgba(0,0,0,.28);overflow:hidden}
-    .video-player iframe{display:block;width:100%;height:100%;border:0}
-\n    /* Cinematic artist-site direction */
-    body{background:#100b0a;font-family:Arial,Helvetica,sans-serif}
-    .wrap{width:100%;max-width:none}
-    header{position:absolute;z-index:20;top:0;left:0;width:100%;height:72px;padding:0 4%;border:0}
-    .brand{display:none}
-    nav{gap:28px;color:#fff;font-size:15px;letter-spacing:0;text-transform:none}
-    nav a{color:#fff;text-shadow:0 1px 8px #000}
-    .hero{min-height:100svh;padding:110px 24px 80px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(90deg,rgba(25,5,3,.24),rgba(25,5,3,.08)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center 38%/cover no-repeat}
-    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,4,2,.28),rgba(20,5,3,.12) 48%,rgba(10,5,4,.48))}
-    .hero .hero-mark{display:none}
-    .hero .eyebrow,.hero .intro,.hero .cta{display:none}
-    .hero h1{position:relative;z-index:2;margin:0;color:#fff;font-size:clamp(58px,9vw,118px);line-height:.88;letter-spacing:-.065em;text-transform:uppercase;text-shadow:0 3px 24px rgba(0,0,0,.38)}
-    .hero h1 span{color:#fff;-webkit-text-stroke:0}
-    .hero h1 span:before{content:"";display:block}
-    section:not(.hero){width:100%;min-height:100svh;padding:120px 5vw 90px;border:0;position:relative;display:flex;flex-direction:column;justify-content:center}
-    #about{background:linear-gradient(rgba(117,39,15,.86),rgba(117,39,15,.86)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center/cover fixed}
-    #music{background:#110e12}
-    
-    #videos{background:#120e0d}
-    #connect{background:#17100e}
-    .section-head{max-width:1240px;width:100%;margin:0 auto 40px}
-    .about-grid{max-width:1240px;width:100%;margin:0 auto;display:block;text-align:center}
-    .about-grid>div{margin-bottom:44px}
-    .about-grid .eyebrow,.section-head .eyebrow{color:#f0b18f}
-    #about h2{font-size:clamp(52px,8vw,96px);color:rgba(255,255,255,.13);margin:0;line-height:.9}
-    .about-grid p{max-width:1100px;margin:0 auto;color:#fff;font-size:clamp(18px,2vw,26px);line-height:1.6}
-    #music .release{max-width:1100px;width:100%;margin:auto}
-    #music h2,#connect h2{font-size:clamp(48px,7vw,82px)}
-    #music .art{min-height:420px}
-    #shows .section-note,#videos .section-note{color:#ddd}
-    #shows h2,#videos h2{font-size:clamp(52px,8vw,100px)}
-    .social{justify-content:center;font-size:15px}
-    footer{padding:28px 5%;background:#100b0a;border:0}
-    @media(max-width:760px){
-      header{height:auto;min-height:68px;padding:18px 20px}
-      nav{width:100%;justify-content:center;gap:clamp(10px,3vw,20px);font-size:12px;flex-wrap:wrap}
-      .hero{min-height:88svh;background-position:54% center}
-      .hero h1{font-size:clamp(54px,14vw,92px)}
-      section:not(.hero){min-height:85svh;padding:100px 22px 70px}
-      #about{background-attachment:scroll}
-      #music .release{grid-template-columns:1fr}
-      #music .art{min-height:300px}
-      .tracks{grid-template-columns:1fr}
-      .about-grid p{font-size:18px}
-      footer{padding:24px 20px}
-    }
-    @media(max-width:390px){nav{gap:9px;font-size:11px}}
-  </style>
+  .spotify-embed{width:min(100%,900px);margin:0 auto;min-height:352px;border-radius:12px;overflow:hidden;background:#121212}
+  .spotify-embed iframe{display:block;width:100%;height:352px;border:0}
+\n  .video-player{width:min(100%,1100px);margin:0 auto;aspect-ratio:16/9;background:#080808;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 80px rgba(0,0,0,.28);overflow:hidden}
+  .video-player iframe{display:block;width:100%;height:100%;border:0}
+\n  /* Cinematic artist-site direction */
+  body{background:#100b0a;font-family:Arial,Helvetica,sans-serif}
+  .wrap{width:100%;max-width:none}
+  header{position:absolute;z-index:20;top:0;left:0;width:100%;height:72px;padding:0 4%;border:0}
+  .brand{display:none}
+  nav{gap:28px;color:#fff;font-size:15px;letter-spacing:0;text-transform:none}
+  nav a{color:#fff;text-shadow:0 1px 8px #000}
+  .hero{min-height:100svh;padding:110px 24px 80px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(90deg,rgba(25,5,3,.24),rgba(25,5,3,.08)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center 38%/cover no-repeat}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,4,2,.28),rgba(20,5,3,.12) 48%,rgba(10,5,4,.48))}
+  .hero .hero-mark{display:none}
+  .hero .eyebrow,.hero .intro,.hero .cta{display:none}
+  .hero h1{position:relative;z-index:2;margin:0;color:#fff;font-size:clamp(58px,9vw,118px);line-height:.88;letter-spacing:-.065em;text-transform:uppercase;text-shadow:0 3px 24px rgba(0,0,0,.38)}
+  .hero h1 span{color:#fff;-webkit-text-stroke:0}
+  .hero h1 span:before{content:"";display:block}
+  section:not(.hero){width:100%;min-height:100svh;padding:120px 5vw 90px;border:0;position:relative;display:flex;flex-direction:column;justify-content:center}
+  #about{background:linear-gradient(rgba(117,39,15,.86),rgba(117,39,15,.86)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center/cover fixed}
+  #music{background:#110e12}
+  
+  #videos{background:#120e0d}
+  #connect{background:#17100e}
+  .section-head{max-width:1240px;width:100%;margin:0 auto 40px}
+  .about-grid{max-width:1240px;width:100%;margin:0 auto;display:block;text-align:center}
+  .about-grid>div{margin-bottom:44px}
+  .about-grid .eyebrow,.section-head .eyebrow{color:#f0b18f}
+  #about h2{font-size:clamp(52px,8vw,96px);color:rgba(255,255,255,.13);margin:0;line-height:.9}
+  .about-grid p{max-width:1100px;margin:0 auto;color:#fff;font-size:clamp(18px,2vw,26px);line-height:1.6}
+  #music .release{max-width:1100px;width:100%;margin:auto}
+  #music h2,#connect h2{font-size:clamp(48px,7vw,82px)}
+  #music .art{min-height:420px}
+  #shows .section-note,#videos .section-note{color:#ddd}
+  #shows h2,#videos h2{font-size:clamp(52px,8vw,100px)}
+  .social{justify-content:center;font-size:15px}
+  footer{padding:28px 5%;background:#100b0a;border:0}
+  @media(max-width:760px){
+   header{height:auto;min-height:68px;padding:18px 20px}
+   nav{width:100%;justify-content:center;gap:clamp(10px,3vw,20px);font-size:12px;flex-wrap:wrap}
+   .hero{min-height:88svh;background-position:54% center}
+   .hero h1{font-size:clamp(54px,14vw,92px)}
+   section:not(.hero){min-height:85svh;padding:100px 22px 70px}
+   #about{background-attachment:scroll}
+   #music .release{grid-template-columns:1fr}
+   #music .art{min-height:300px}
+   .tracks{grid-template-columns:1fr}
+   .about-grid p{font-size:18px}
+   footer{padding:24px 20px}
+  }
+  @media(max-width:390px){nav{gap:9px;font-size:11px}}
+ </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="#top">MANDLA<span>LEE</span></a>
-      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#music">Music</a><a href="#videos">Videos</a><a href="#connect">Contact</a></nav>
-    </header>
-    <main id="top">
-      <section class="hero" style="border:0">
-        <div class="hero-mark" aria-hidden="true"></div>
-        <div class="eyebrow">Independent artist · Phalaborwa, South Africa</div>
-        <h1>MANDLA<span>LEE.</span></h1>
-        <p class="intro">Stories, feeling and perspective — expressed through sound. Welcome to the official home of Mandla Lee.</p>
-        <div><a class="cta" href="#music">Explore the music <span aria-hidden="true">↗</span></a></div>
-      </section>
-      <section id="music">
-        <div class="section-head">
-          <div><div class="eyebrow">The music</div><h2>LATEST RELEASES</h2></div>
-          <p class="section-note">Explore Mandla Lee's music and latest releases on Spotify. This artist embed stays connected to the artist profile.</p>
-        </div>
-        <div class="spotify-embed">
-          <iframe
-            src="https://open.spotify.com/embed/artist/648gw8M3m00WBvL8gQWune?utm_source=generator&theme=0"
-            title="Mandla Lee on Spotify"
-            loading="lazy"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-        <div class="links" style="justify-content:center;margin-top:28px">
-          <a href="https://open.spotify.com/artist/648gw8M3m00WBvL8gQWune" target="_blank" rel="noopener noreferrer">Open Spotify Artist Profile ↗</a>
-        </div>
-      </section>
-      <section id="about">
-        <div class="about-grid">
-          <div><div class="eyebrow">The artist</div><h2>MADE OF<br>MANY STORIES.</h2></div>
-          <p>Mandla Lee is an independent recording artist from Phalaborwa, South Africa, whose music is built around honest expression and storytelling. Versatile in sound and approach, he moves between moods and musical influences to capture different sides of life — the setbacks, the ambition, the uncertainty and the moments that keep us moving. His work is personal without being limited to one experience, bringing feeling and perspective into every release. With LIFE IN PURPLE, Mandla Lee introduces a growing catalogue shaped by individuality, growth and the freedom to explore his sound.</p>
-        </div>
-      </section>
-      \n      <section id="videos">
-        <div class="section-head">
-          <div><div class="eyebrow">Watch</div><h2>VIDEOS</h2></div>
-          <p class="section-note">The latest uploads from the Mandla Lee YouTube channel. New videos appear here automatically.</p>
-        </div>
-        <div class="video-player">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFdFMuD5jnzWnvWLc2qlRSRA"
-            title="Latest Mandla Lee videos"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
-        </div>
-        <div class="links" style="justify-content:center;margin-top:28px">
-          <a href="https://www.youtube.com/@mandla_lee" target="_blank" rel="noopener noreferrer">Visit YouTube Channel ↗</a>
-          <a href="https://www.youtube.com/@mandla_lee?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a>
-        </div>
-      </section>\n      <section id="connect">
-        <div class="section-head"><div><div class="eyebrow">Stay connected</div><h2>FOLLOW THE JOURNEY.</h2></div></div>
-        <div class="social">
-          <a href="https://www.instagram.com/mandla_lee/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-          <a href="https://www.tiktok.com/@mandla_lee" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
-          <a href="https://www.youtube.com/channel/UCdFMuD5jnzWnvWLc2qlRSRA" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-          <a href="https://open.spotify.com/search/Mandla%20Lee" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
-        </div>
-      </section>
-    </main>
-    <footer><span>© <span id="year">2026</span> MANDLA LEE</span><span>INDEPENDENT · SOUTH AFRICA</span></footer>
-  </div>
+ <div class="wrap">
+  <header>
+   <a class="brand" href="#top">MANDLA<span>LEE</span></a>
+   <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#music">Music</a><a href="#videos">Videos</a><a href="#connect">Contact</a></nav>
+  </header>
+  <main id="top">
+   <section class="hero" style="border:0">
+    <div class="hero-mark" aria-hidden="true"></div>
+    <div class="eyebrow">Independent artist · Phalaborwa, South Africa</div>
+    <h1>MANDLA<span>LEE.</span></h1>
+    <p class="intro">Stories, feeling and perspective expressed through sound. Welcome to the official home of Mandla Lee.</p>
+    <div><a class="cta" href="#music">Explore the music <span aria-hidden="true">↗</span></a></div>
+   </section>
+   <section id="music">
+    <div class="section-head">
+     <div><div class="eyebrow">The music</div><h2>LATEST RELEASES</h2></div>
+     <p class="section-note">Explore Mandla Lee's music and latest releases on Spotify. This artist embed stays connected to the artist profile.</p>
+    </div>
+    <div class="links" style="justify-content:center;margin:0 auto 28px">
+     <span class="track">NAVAL HILL</span>
+     <span class="track">LIFE IN PURPLE</span>
+     <span class="track">TYANARCHY VOL. 1</span>
+     <span class="track">TYANARCHY VOL. 2</span>
+    </div>
+    <div class="spotify-embed">
+     <iframe
+      src="https://open.spotify.com/embed/artist/648gw8M3m00WBvL8gQWune?utm_source=generator&theme=0"
+      title="Mandla Lee on Spotify"
+      loading="lazy"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="links" style="justify-content:center;margin-top:28px">
+     <a href="https://open.spotify.com/artist/648gw8M3m00WBvL8gQWune" target="_blank" rel="noopener noreferrer">Open Spotify Artist Profile ↗</a>
+    </div>
+   </section>
+   <section id="about">
+    <div class="about-grid">
+     <div><div class="eyebrow">The artist</div><h2>MADE OF<br>MANY STORIES.</h2></div>
+     <p>Mandla Lee is an independent recording artist from Phalaborwa, South Africa, creating music shaped by personal expression, perspective and storytelling. His sound is not confined to one genre or formula. He approaches each project as an opportunity to explore different moods, influences and dimensions of his identity. With releases including Naval Hill, LIFE IN PURPLE, TYANARCHY VOL. 1 and TYANARCHY VOL. 2, Mandla Lee is building a catalogue that reflects an evolving artist, one willing to experiment, take creative risks and tell stories in his own way. Rooted in where he comes from but open to where music can take him, he continues to shape a sound and identity that are distinctly his own.</p>
+    </div>
+   </section>
+   \n   <section id="videos">
+    <div class="section-head">
+     <div><div class="eyebrow">Watch</div><h2>VIDEOS</h2></div>
+     <p class="section-note">The latest uploads from the Mandla Lee YouTube channel. New videos appear here automatically.</p>
+    </div>
+    <div class="video-player">
+     <iframe
+      src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFdFMuD5jnzWnvWLc2qlRSRA"
+      title="Latest Mandla Lee videos"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen></iframe>
+    </div>
+    <div class="links" style="justify-content:center;margin-top:28px">
+     <a href="https://www.youtube.com/@mandla_lee" target="_blank" rel="noopener noreferrer">Visit YouTube Channel ↗</a>
+     <a href="https://www.youtube.com/@mandla_lee?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a>
+    </div>
+   </section>\n   <section id="connect">
+    <div class="section-head"><div><div class="eyebrow">Stay connected</div><h2>FOLLOW THE JOURNEY.</h2></div></div>
+    <div class="social">
+     <a href="https://www.instagram.com/mandla_lee/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+     <a href="https://www.tiktok.com/@mandla_lee" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+     <a href="https://www.youtube.com/channel/UCdFMuD5jnzWnvWLc2qlRSRA" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+     <a href="https://open.spotify.com/search/Mandla%20Lee" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
+    </div>
+   </section>
+  </main>
+  <footer><span>© <span id="year">2026</span> MANDLA LEE</span><span>INDEPENDENT · SOUTH AFRICA</span><a href="privacy.html">Privacy Policy</a></footer>
+ </div>
 </body>
 </html>
