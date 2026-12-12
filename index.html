@@ -42,14 +42,60 @@
     .social{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
     footer{padding:30px 0 42px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}
     @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}nav{gap:13px;font-size:10px}.hero{min-height:520px;padding:80px 0}.hero-mark{width:48vw;right:-9%;top:38%;opacity:.65}h1{font-size:clamp(62px,17vw,100px)}.intro{max-width:360px;position:relative;z-index:1}.release,.about-grid{grid-template-columns:1fr;gap:28px}.art{min-height:300px}.section-head{display:block}.section-note{margin-top:16px}.tracks{grid-template-columns:1fr}section{padding:66px 0}footer{flex-direction:column}}
-    @media(max-width:420px){nav a:nth-child(2){display:none}.hero-mark{top:33%}}
+    /* Cinematic artist-site direction */
+    body{background:#100b0a;font-family:Arial,Helvetica,sans-serif}
+    .wrap{width:100%;max-width:none}
+    header{position:absolute;z-index:20;top:0;left:0;width:100%;height:72px;padding:0 4%;border:0}
+    .brand{display:none}
+    nav{gap:28px;color:#fff;font-size:15px;letter-spacing:0;text-transform:none}
+    nav a{color:#fff;text-shadow:0 1px 8px #000}
+    .hero{min-height:100svh;padding:110px 24px 80px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(90deg,rgba(25,5,3,.24),rgba(25,5,3,.08)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center 38%/cover no-repeat}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,4,2,.28),rgba(20,5,3,.12) 48%,rgba(10,5,4,.48))}
+    .hero .hero-mark{display:none}
+    .hero .eyebrow,.hero .intro,.hero .cta{display:none}
+    .hero h1{position:relative;z-index:2;margin:0;color:#fff;font-size:clamp(58px,9vw,118px);line-height:.88;letter-spacing:-.065em;text-transform:uppercase;text-shadow:0 3px 24px rgba(0,0,0,.38)}
+    .hero h1 span{color:#fff;-webkit-text-stroke:0}
+    .hero h1 span:before{content:"";display:block}
+    section:not(.hero){width:100%;min-height:100svh;padding:120px 5vw 90px;border:0;position:relative;display:flex;flex-direction:column;justify-content:center}
+    #about{background:linear-gradient(rgba(117,39,15,.86),rgba(117,39,15,.86)),url("WhatsApp%20Image%202026-12-02%20at%2022.09.24%20(1).jpeg") center/cover fixed}
+    #music{background:#110e12}
+    #shows{background:#1a1110}
+    #videos{background:#120e0d}
+    #connect{background:#17100e}
+    .section-head{max-width:1240px;width:100%;margin:0 auto 40px}
+    .about-grid{max-width:1240px;width:100%;margin:0 auto;display:block;text-align:center}
+    .about-grid>div{margin-bottom:44px}
+    .about-grid .eyebrow,.section-head .eyebrow{color:#f0b18f}
+    #about h2{font-size:clamp(52px,8vw,96px);color:rgba(255,255,255,.13);margin:0;line-height:.9}
+    .about-grid p{max-width:1100px;margin:0 auto;color:#fff;font-size:clamp(18px,2vw,26px);line-height:1.6}
+    #music .release{max-width:1100px;width:100%;margin:auto}
+    #music h2,#connect h2{font-size:clamp(48px,7vw,82px)}
+    #music .art{min-height:420px}
+    #shows .section-note,#videos .section-note{color:#ddd}
+    #shows h2,#videos h2{font-size:clamp(52px,8vw,100px)}
+    .social{justify-content:center;font-size:15px}
+    footer{padding:28px 5%;background:#100b0a;border:0}
+    @media(max-width:760px){
+      header{height:auto;min-height:68px;padding:18px 20px}
+      nav{width:100%;justify-content:center;gap:clamp(10px,3vw,20px);font-size:12px;flex-wrap:wrap}
+      .hero{min-height:88svh;background-position:54% center}
+      .hero h1{font-size:clamp(54px,14vw,92px)}
+      section:not(.hero){min-height:85svh;padding:100px 22px 70px}
+      #about{background-attachment:scroll}
+      #music .release{grid-template-columns:1fr}
+      #music .art{min-height:300px}
+      .tracks{grid-template-columns:1fr}
+      .about-grid p{font-size:18px}
+      footer{padding:24px 20px}
+    }
+    @media(max-width:390px){nav{gap:9px;font-size:11px}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <a class="brand" href="#top">MANDLA<span>LEE</span></a>
-      <nav aria-label="Main navigation"><a href="#music">Music</a><a href="#about">About</a><a href="#connect">Connect</a></nav>
+      <nav aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#music">Music</a><a href="#shows">Shows</a><a href="#videos">Videos</a><a href="#connect">Contact</a></nav>
     </header>
     <main id="top">
       <section class="hero" style="border:0">
@@ -84,7 +130,7 @@
           <p>Mandla Lee is an independent artist from Phalaborwa, South Africa. His music is rooted in expression and storytelling, moving across sounds and moods while keeping the human experience at its centre.</p>
         </div>
       </section>
-      <section id="connect">
+      <section id="shows"><div class="section-head"><div><div class="eyebrow">Live</div><h2>SHOWS</h2></div><p class="section-note">Live dates and appearances will be announced here.</p></div></section>\n      <section id="videos"><div class="section-head"><div><div class="eyebrow">Watch</div><h2>VIDEOS</h2></div><p class="section-note">Music videos, visuals and moments from the journey.</p></div><div class="links" style="justify-content:center"><a href="https://www.youtube.com/channel/UCdFMuD5jnzWnvWLc2qlRSRA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div></section>\n      <section id="connect">
         <div class="section-head"><div><div class="eyebrow">Stay connected</div><h2>FOLLOW THE JOURNEY.</h2></div></div>
         <div class="social">
           <a href="https://www.instagram.com/mandla_lee/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
