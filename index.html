@@ -42,7 +42,10 @@
     .social{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
     footer{padding:30px 0 42px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line)}
     @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}nav{gap:13px;font-size:10px}.hero{min-height:520px;padding:80px 0}.hero-mark{width:48vw;right:-9%;top:38%;opacity:.65}h1{font-size:clamp(62px,17vw,100px)}.intro{max-width:360px;position:relative;z-index:1}.release,.about-grid{grid-template-columns:1fr;gap:28px}.art{min-height:300px}.section-head{display:block}.section-note{margin-top:16px}.tracks{grid-template-columns:1fr}section{padding:66px 0}footer{flex-direction:column}}
-    /* Cinematic artist-site direction */
+
+    .video-player{width:min(100%,1100px);margin:0 auto;aspect-ratio:16/9;background:#080808;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 80px rgba(0,0,0,.28);overflow:hidden}
+    .video-player iframe{display:block;width:100%;height:100%;border:0}
+\n    /* Cinematic artist-site direction */
     body{background:#100b0a;font-family:Arial,Helvetica,sans-serif}
     .wrap{width:100%;max-width:none}
     header{position:absolute;z-index:20;top:0;left:0;width:100%;height:72px;padding:0 4%;border:0}
@@ -130,7 +133,25 @@
           <p>Mandla Lee is an independent artist from Phalaborwa, South Africa. His music is rooted in expression and storytelling, moving across sounds and moods while keeping the human experience at its centre.</p>
         </div>
       </section>
-      <section id="shows"><div class="section-head"><div><div class="eyebrow">Live</div><h2>SHOWS</h2></div><p class="section-note">Live dates and appearances will be announced here.</p></div></section>\n      <section id="videos"><div class="section-head"><div><div class="eyebrow">Watch</div><h2>VIDEOS</h2></div><p class="section-note">Music videos, visuals and moments from the journey.</p></div><div class="links" style="justify-content:center"><a href="https://www.youtube.com/channel/UCdFMuD5jnzWnvWLc2qlRSRA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div></section>\n      <section id="connect">
+      <section id="shows"><div class="section-head"><div><div class="eyebrow">Live</div><h2>SHOWS</h2></div><p class="section-note">Live dates and appearances will be announced here.</p></div></section>\n      <section id="videos">
+        <div class="section-head">
+          <div><div class="eyebrow">Watch</div><h2>VIDEOS</h2></div>
+          <p class="section-note">The latest uploads from the Mandla Lee YouTube channel. New videos appear here automatically.</p>
+        </div>
+        <div class="video-player">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFdFMuD5jnzWnvWLc2qlRSRA"
+            title="Latest Mandla Lee videos"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+        <div class="links" style="justify-content:center;margin-top:28px">
+          <a href="https://www.youtube.com/@mandla_lee" target="_blank" rel="noopener noreferrer">Visit YouTube Channel ↗</a>
+          <a href="https://www.youtube.com/@mandla_lee?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe ↗</a>
+        </div>
+      </section>\n      <section id="connect">
         <div class="section-head"><div><div class="eyebrow">Stay connected</div><h2>FOLLOW THE JOURNEY.</h2></div></div>
         <div class="social">
           <a href="https://www.instagram.com/mandla_lee/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
